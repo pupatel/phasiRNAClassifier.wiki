@@ -7,9 +7,9 @@ small RNA classes.
 
 ![Overall Workflow](https://github.com/pupatel/phasiRNAClassifier/blob/master/img/Workflow.png)
 
-_**1. Generate_Features:**_ Generates sequence-based and structural features of plant small RNAs.
+_**1. [Generate Features](https://github.com/pupatel/phasiRNAClassifier/wiki/Generate-Features):**_ Generates sequence-based and structural features of plant small RNAs.
 
-_**2. buildClassifier:**_ Classifier is built, trained and tested using _k-fold_ cross-validation approach and outputs performance mesaures with ROC curve in the Results folder.
+_**2. [Build Classifier](https://github.com/pupatel/phasiRNAClassifier/wiki/Build-Classifier):**_ Classifier is built, trained and tested using _k-fold_ cross-validation approach and outputs performance mesaures with ROC curve in the Results folder.
 
 
 
