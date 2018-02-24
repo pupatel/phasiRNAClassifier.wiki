@@ -12,5 +12,10 @@ _**1. [Generate Features](https://github.com/pupatel/phasiRNAClassifier/wiki/Gen
 _**2. [Build Classifier](https://github.com/pupatel/phasiRNAClassifier/wiki/Build-Classifier):**_ Classifier is built, trained and tested using _k-fold_ cross-validation approach and outputs performance mesaures with ROC curve in the Results folder.
 
 
+---
+
+Author:   
+Parth Patel  
+pupatel@udel.edu | parth1415@gmail.com
 
 
