@@ -1,7 +1,7 @@
 This wiki provides details about using buildClassifier.py script.
 
 ### **Required Dependencies**
-`1. Python 2.x` and following python modules:  
+`Python 2.x` and following python modules:  
 * `pandas  `  
 * `Numpy  ` 
 * `Scipy `
@@ -23,6 +23,6 @@ This wiki provides details about using buildClassifier.py script.
 `python buildClassifier.py`
 
 ### **Output File**
-* Results Folder
- 1. Performance measure.txt
- 2. ROC_Curve
+* **Results Folder**
+   1.  Performance_Report.txt - Performance measures such as accuracy, sensitivity, specificity, precision, confusion matrix, and information gain based ranked `Best_k_features`  
+   1.  ROC_Detailed.png
