@@ -6,8 +6,8 @@ This wiki provides details about using Generate_Features.py script.
 * Installation instructions - http://bioinformatics.hitsz.edu.cn/repDNA/download  
 * Note: Copy repDNA folder in the same folder as the Generate_Features.py script.    
 
-`3. RNAfold` - Calculate minimum free energy secondary structures and partition function of RNAs
-* Installation instruction: https://www.tbi.univie.ac.at/RNA/#download
+`3. Numpy`
+
 
 ### **Script Parameters**
 * positiveSet=  text file containing phasiRNA sequences (e.g."Pos.txt")
