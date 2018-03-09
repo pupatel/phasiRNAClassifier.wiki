@@ -5,7 +5,7 @@ small RNA classes.
 
 **Note:** Below workflow along with the performance on rice and maize genome is throughly descibed in the manuscript [[preprint]](https://www.biorxiv.org/content/early/2018/01/07/242727).
 
-![Overall Workflow](https://github.com/pupatel/phasiRNAClassifier/blob/master/img/Workflow.png)
+![Overall Workflow](https://github.com/pupatel/phasiRNAClassifier/blob/master/img/workflow.png)
 
 _**1. [Generate Features](https://github.com/pupatel/phasiRNAClassifier/wiki/Generate-Features):**_ Generates sequence-based and structural features of plant small RNAs.
 
