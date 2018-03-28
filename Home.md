@@ -3,7 +3,7 @@ _**phasiRNAClassifier**_ is a machine learning-based workflow repository focused
 of plant small RNAs. Our objective is to identify unique attributes of rice and maize reproductive phasiRNAs relative to other, better-described  
 small RNA classes. 
 
-**Note:** Below workflow along with the performance on rice and maize genome is throughly descibed in the manuscript [[preprint]](https://www.biorxiv.org/content/early/2018/01/07/242727).
+**Note:** Below workflow along with the performance on rice and maize genome is thoroughly described in the manuscript [[preprint]](https://www.biorxiv.org/content/early/2018/01/07/242727).
 
 ![Overall Workflow](https://github.com/pupatel/phasiRNAClassifier/blob/master/img/workflow.png)
 
